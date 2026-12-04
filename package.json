@@ -44,6 +44,7 @@
     "llm"
   ],
   "license": "MIT",
+  "author": "dubovka (https://github.com/dubovkar)",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/dubovkar/crmrails.git"
